@@ -2,9 +2,26 @@
 
 A plane tracker for your own wall. It shows the plane going past your window right now, in the style of an LED departure board, with no ads and no account.
 
-- **Wall** (`/`): the nearest plane, with airline, route, aircraft, height, distance and direction. If nothing is near, it counts down to the next one. Below that is a list of what just went over. Military aircraft get their own look.
-- **Radar** (`/radar`): every plane around you on a simple map.
+![The wall showing a British Airways A320 from Edinburgh to Heathrow, 2.9 miles away](docs/wall.png)
 
+## What it shows
+**Wall** (`/`): the nearest plane, with airline, route, aircraft, height, distance and direction. Below it is a list of what just went over.
+
+If nothing is near, it counts down to the next one:
+
+![The wall counting down to a KLM flight from Amsterdam to Bristol, due in 5 minutes](docs/wall-next.png)
+
+Military aircraft get their own look:
+
+![The wall in green, showing an RAF A400M Atlas with a drawing of the aircraft](docs/wall-military.png)
+
+**Radar** (`/radar`): every plane around you on a simple map.
+
+<img src="docs/radar.png" width="360" alt="The radar page on a phone, with planes around London and a list of what just went over">
+
+The pictures use made-up flights around Big Ben.
+
+## About
 It is one small Node server with no packages to install and no API keys. It is made for the UK: the map and the position check only cover the UK.
 
 ## Run it
