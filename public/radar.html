@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Overhead radar</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<link rel="apple-touch-icon" href="/icon.png"><link rel="icon" href="/icon.png">
+<link rel="manifest" href="/manifest.json">
+<link rel="stylesheet" href="/style.css">
+<script type="module" src="/radar.js"></script>
+</head>
+<body class="radar">
+<main>
+  <canvas id="map" role="img" aria-label="Map of aircraft near the house. The same aircraft are listed beside it."></canvas>
+  <p id="status" role="status">Connecting</p>
+  <div class="zoom"><button type="button" id="in" aria-label="Zoom in">+</button><button type="button" id="out" aria-label="Zoom out">&minus;</button></div>
+</main>
+<aside>
+  <section id="card" hidden></section>
+  <button type="button" id="guess" hidden>The house position is approximate. Set it properly</button>
+  <section><h2>Just went over</h2>
+    <div class="picks"><button type="button" data-pick="latest" aria-pressed="true">Latest</button><button type="button" data-pick="week" aria-pressed="false">7 days</button><button type="button" data-pick="mil" aria-pressed="false">Military</button></div>
+    <ol id="over"></ol></section>
+  <section><h2 id="count">In the air now</h2><ol id="air"></ol></section>
+</aside>
+</body>
+</html>
