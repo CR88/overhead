@@ -50,3 +50,6 @@ The server only listens on the computer it runs on. To see it on a phone, tablet
 - Fonts: X11 misc-fixed (public domain)
 
 Not connected with any airline, air force or FlightWall.
+
+## Licence
+The code is under the MIT licence: use it, change it and share it as you like. The map, town and plane data keep their own licences, listed above.
